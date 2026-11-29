@@ -1,8 +1,8 @@
-# rubiks-solver-29nov26
+# rubiks-solver-29nov26-v2
 
 [![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
-[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/h05meigames2/rubiks-solver-29nov26/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
-[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/h05meigames2/rubiks-solver-29nov26/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/h05meigames2/rubiks-solver-29nov26-v2/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/h05meigames2/rubiks-solver-29nov26-v2/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
 
 **A from-scratch Rubik's Cube solver for [rubiks-cube-solver-01-run-20261129](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)** — one program that answers a set of ten scrambled 3×3×3 cubes with short move strings in the half-turn metric. No public solver code is used: the two-phase search, its pruning tables, and the cube model were all written for this entry.
 
